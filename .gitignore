@@ -1,0 +1,17 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Machine-specific: SDK path and the personal Google OAuth client id/secret
+local.properties
+
+# Agent handoff notes (never committed)
+handoffContext/

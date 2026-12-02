@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wear Calendar</string>
+
+    <string name="tile_next_event">Next event</string>
+    <string name="tile_next_event_description">The event in progress or coming up, with a live countdown</string>
+    <string name="tile_agenda">Agenda</string>
+    <string name="tile_agenda_description">Your next few events</string>
+    <string name="tile_month">Month</string>
+    <string name="tile_month_description">This month at a glance, busy days marked</string>
+
+    <string name="complication_next_event">Next event</string>
+    <string name="complication_launcher">Calendar</string>
+</resources>

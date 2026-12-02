@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Picker preview: headline, an event card in its calendar color, the edge button. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+    <path android:fillColor="#FF000000" android:pathData="M96,0a96,96 0,1 1,0 192a96,96 0,1 1,0 -192z" />
+    <path android:fillColor="#FFD3E3FD" android:pathData="M72,30h48a4,4 0,0 1,0 8h-48a4,4 0,0 1,0 -8z" />
+    <path android:fillColor="#FF7BAAF7" android:pathData="M30,56h132a20,20 0,0 1,20 20v32a20,20 0,0 1,-20 20h-132a20,20 0,0 1,-20 -20v-32a20,20 0,0 1,20 -20z" />
+    <path android:fillColor="#FF0B1D3A" android:pathData="M36,74h90a5,5 0,0 1,0 10h-90a5,5 0,0 1,0 -10z" />
+    <path android:fillColor="#AA0B1D3A" android:pathData="M36,94h60a4,4 0,0 1,0 8h-60a4,4 0,0 1,0 -8z" />
+    <path android:fillColor="#FFA8C7FA" android:pathData="M52,150h88a14,14 0,0 1,0 28h-88a14,14 0,0 1,0 -28z" />
+</vector>

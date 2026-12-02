@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Picker preview: date headline, three event rows with color stripes, the edge button. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+    <path android:fillColor="#FF000000" android:pathData="M96,0a96,96 0,1 1,0 192a96,96 0,1 1,0 -192z" />
+    <path android:fillColor="#FFD3E3FD" android:pathData="M66,30h60a4,4 0,0 1,0 8h-60a4,4 0,0 1,0 -8z" />
+    <path android:fillColor="#FF7BAAF7" android:pathData="M30,54h4v24h-4z" />
+    <path android:fillColor="#FFE3E3E3" android:pathData="M42,56h90a4,4 0,0 1,0 8h-90a4,4 0,0 1,0 -8z" />
+    <path android:fillColor="#FF9AA0A6" android:pathData="M42,69h50a3,3 0,0 1,0 6h-50a3,3 0,0 1,0 -6z" />
+    <path android:fillColor="#FF33B679" android:pathData="M30,86h4v24h-4z" />
+    <path android:fillColor="#FFE3E3E3" android:pathData="M42,88h110a4,4 0,0 1,0 8h-110a4,4 0,0 1,0 -8z" />
+    <path android:fillColor="#FF9AA0A6" android:pathData="M42,101h40a3,3 0,0 1,0 6h-40a3,3 0,0 1,0 -6z" />
+    <path android:fillColor="#FFF4511E" android:pathData="M30,118h4v24h-4z" />
+    <path android:fillColor="#FFE3E3E3" android:pathData="M42,120h80a4,4 0,0 1,0 8h-80a4,4 0,0 1,0 -8z" />
+    <path android:fillColor="#FF9AA0A6" android:pathData="M42,133h56a3,3 0,0 1,0 6h-56a3,3 0,0 1,0 -6z" />
+    <path android:fillColor="#FFA8C7FA" android:pathData="M52,154h88a12,12 0,0 1,0 24h-88a12,12 0,0 1,0 -24z" />
+</vector>
